@@ -16,15 +16,15 @@
         , <&gpio1  6 (GPIO_ACTIVE_HIGH | GPIO_PULL_DOWN)>;  // R5 106
 
     col-gpios
-        = <&gpio0 29 GPIO_ACTIVE_HIGH>   // C10 029 (列11)
-        , <&gpio0  2 GPIO_ACTIVE_HIGH>   // C9  002 (列12)
-        , <&gpio1 15 GPIO_ACTIVE_HIGH>   // C8  115 (列13)
-        , <&gpio1 13 GPIO_ACTIVE_HIGH>   // C7  113 (列14)
-        , <&gpio1 11 GPIO_ACTIVE_HIGH>   // C6  111 (列15)
+        = <&gpio0 17 GPIO_ACTIVE_HIGH>   // C0  017 (列11)
+        , <&gpio0 20 GPIO_ACTIVE_HIGH>   // C1  020 (列12)
+        , <&gpio0 22 GPIO_ACTIVE_HIGH>   // C2  022 (列13)
+        , <&gpio0 24 GPIO_ACTIVE_HIGH>   // C3  024 (列14)
+        , <&gpio0  9 GPIO_ACTIVE_HIGH>   // C4  009 (列15)
         , <&gpio0 10 GPIO_ACTIVE_HIGH>   // C5  010 (列16)
-        , <&gpio0  9 GPIO_ACTIVE_HIGH>   // C4  009 (列17)
-        , <&gpio0 24 GPIO_ACTIVE_HIGH>   // C3  024 (列18)
-        , <&gpio0 22 GPIO_ACTIVE_HIGH>   // C2  022 (列19)
-        , <&gpio0 20 GPIO_ACTIVE_HIGH>   // C1  020 (列20)
-        , <&gpio0 17 GPIO_ACTIVE_HIGH>;  // C0  017 (列21)
+        , <&gpio1 11 GPIO_ACTIVE_HIGH>   // C6  111 (列17)
+        , <&gpio1 13 GPIO_ACTIVE_HIGH>   // C7  113 (列18)
+        , <&gpio1 15 GPIO_ACTIVE_HIGH>   // C8  115 (列19)
+        , <&gpio0  2 GPIO_ACTIVE_HIGH>   // C9  002 (列20)
+        , <&gpio0 29 GPIO_ACTIVE_HIGH>;  // C10 029 (列21)
 };
