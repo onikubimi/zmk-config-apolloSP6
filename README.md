@@ -4,4 +4,4 @@
 ![PCB](apolloSP6.png)
 
 
-![KLE](keyboard-layout.png)
+![KLE](keyboard-layout2.png)
